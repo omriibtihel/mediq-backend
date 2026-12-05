@@ -2,7 +2,7 @@
 
 API de MedIQ, une plateforme d'apprentissage automatique pour données médicales tabulaires, utilisée par des médecins chercheurs. Projet de fin d'études (ISIMM, 2026) réalisé au LTIM, Faculté de Médecine de Monastir, noté 18/20.
 
-- Interface : [pfe_frontend](https://github.com/omriibtihel/pfe_frontend)
+- Interface : [mediq-frontend](https://github.com/omriibtihel/mediq-frontend)
 - Plateforme en ligne : http://ct-iama.org/app/medicalvision
 
 ## Fonctionnalités
