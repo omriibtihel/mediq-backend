@@ -1,4 +1,32 @@
-# pfe_backend
+# MedIQ : API (back-end)
+
+API de MedIQ, une plateforme d'apprentissage automatique pour données médicales tabulaires, utilisée par des médecins chercheurs. Projet de fin d'études (ISIMM, 2026) réalisé au LTIM, Faculté de Médecine de Monastir, noté 18/20.
+
+- Interface : [pfe_frontend](https://github.com/omriibtihel/pfe_frontend)
+- Plateforme en ligne : http://ct-iama.org/app/medicalvision
+
+## Fonctionnalités
+
+- Import, exploration et versionnement des jeux de données ; nettoyage dont chaque opération est tracée.
+- Entraînement automatisé (FLAML, scikit-learn, XGBoost, LightGBM, CatBoost) avec pipelines anti-fuite, validation croisée imbriquée et rééquilibrage SMOTE audité.
+- Explicabilité des prédictions : SHAP, LIME et contrefactuels DiCE.
+- Rapports cliniques rédigés par LLM (LLaMA 3.3 via l'API Groq), avec un repli déterministe qui produit un rapport même sans accès à l'API.
+- Authentification JWT et suivi de l'entraînement en temps réel (SSE).
+
+## Stack
+
+FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, Docker. Environ 700 tests pytest. L'organisation du code est décrite dans [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## Démarrage local
+
+```bash
+cp .env.example .env          # puis renseigner les valeurs
+pip install -r requirements.txt
+alembic upgrade head
+uvicorn app.main:app --reload # documentation : http://localhost:8000/docs
+```
+
+---
 
 ## Training API payload (`/api/projects/{project_id}/training/*`)
 
